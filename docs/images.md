@@ -12,6 +12,11 @@ Add funny effects to images, GIFs and avatars.
 
 Choose an effect in the menu, which only you can see, and click `Post` to send the result.
 
+![Image Editing Menu](https://cdn.cookieapp.me/docs/images/image_editing.png){ width="450" }
+/// caption
+Choose an effect, add a text or change the eyes.
+///
+
 ### Chat Shortcut
 On servers, you can also write a message that starts with a mention of Cookie, followed by an effect:
 

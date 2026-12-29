@@ -31,6 +31,7 @@ On servers, you can also write a message that starts with a mention of Cookie, f
 | --- | --- |
 | Animated | `shake`, `spin`, `wave`, `swirl`, `pulse`, `rainbow`, `glitch`, `triggered` |
 | Filters | `deepfry`, `android`, `pixelate`, `blur`, `invert`, `grayscale`, `explode`, `implode`, `flip`, `flop`, `wasted`, `wall`, `magik` |
+| Poses | `dab`, `pat` |
 | Text | `meme`, `caption` |
 | Eyes | `eyes red`, `eyes laser`, `eyes googly`, `eyes money`, `eyes big` |
 

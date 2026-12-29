@@ -11,6 +11,40 @@ Here you can find new features and improvements in each version of Cookie.
     [Support Server](https://cookieapp.me/support) for more details about bug reports and fixes.
 
 
+## 2026.12.0
+
+### 🎨 New Feature: [Image Editing](user_features.md#image-editing)
+- Use `/image` to edit images, GIFs and avatars with **28 effects**, such as memes, deepfry or laser eyes.
+- Right-click a message and select `Apps > Edit image`, or write `@Cookie deepfry @user` in the chat.
+
+### 🎫 Ticket System
+- Added **ticket reviews**: Users can rate the support with 1–5 stars after their ticket has been closed.
+    - Set a review channel in `/ticket settings` and disable reviews for single categories if needed.
+    - `/mod user` shows the average rating of a moderator.
+
+### ⚙️ Automations
+- New `Create thread` action, which opens a thread for every new message.
+- New `Delete messages without media` action to create media-only channels.
+
+### 🎉 Giveaways
+- DMs to giveaway creators and sponsors can now be disabled in `/settings`.
+
+### 📝 Logging
+- The message log can now show **raw message content** without Markdown formatting.
+
+### 🤗 Fun
+- `/hug`, `/punch` and `/cuddle` now count how often you have done it to a user.
+- `/fortnite` now shows the result of all votes.
+
+### 🎲 Games
+- Hangman now shows the letters that are left, translates the category and keeps the language in which
+  the game was started.
+
+### 🖌️ Miscellaneous
+- Colors can now be selected with a **color picker**.
+- New design for the cookie jar.
+
+
 ## 2026.10.0
 
 ### 📝 Applications

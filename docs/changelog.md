@@ -13,7 +13,7 @@ Here you can find new features and improvements in each version of Cookie.
 
 ## 2026.12.0
 
-### 🎨 New Feature: [Image Editing](user_features.md#image-editing)
+### 🎨 New Feature: [Image Editing](image_editing.md)
 - Use `/image` to edit images, GIFs and avatars with **28 effects**, such as memes, deepfry or laser eyes.
 - Right-click a message and select `Apps > Edit image`, or write `@Cookie deepfry @user` in the chat.
 

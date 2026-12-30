@@ -32,9 +32,13 @@ Here you can find new features and improvements in each version of Cookie.
 - The TempVoice panel can now be sent to announcement channels, voice channels and public threads.
 - Welcome messages can now be sent to announcement channels.
 
+### 📅 Year in Review
+- Choose between two styles, `Bakery` and `Panel`, with a button on every page.
+- New charts for your months, active days and top commands.
+- The images now have a higher resolution.
+
 ### 🖌️ Miscellaneous
 - New design for `/daily`, `/steal` and `/cookie_party`.
-- Year in review images now have a higher resolution.
 
 
 ## 2026.12.0

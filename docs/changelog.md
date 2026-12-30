@@ -13,7 +13,13 @@ Here you can find new features and improvements in each version of Cookie.
 
 ## 2026.12.1
 
-### 📝 Logging
+### 💻 Dashboard
+- You can now start **giveaways** in the dashboard, including a sponsor and requirements.
+- The overview page now shows the **voice minutes** and the **Premium status** of your server.
+- Permissions for the ticket history, the ticket settings and each log can now be set separately.
+- New pages are marked in the sidebar, and the news menu shows what has changed.
+
+### 📝 [Logging](mod/logging.md)
 - **Mod logs** can now be configured in the **dashboard**, including log channels, events, extra options and excluded channels.
 
 ### 🖼️ [Server Banner](features/banner.md)
@@ -27,12 +33,19 @@ Here you can find new features and improvements in each version of Cookie.
 ### 🎫 Ticket System
 - New tickets now take over **message permissions** from their Discord category, such as attaching files or adding reactions.
 - The ticket limit can be removed, and open and closed tickets can now use the same Discord category.
+- `/ticket settings` now links to the ticket history in the dashboard.
+
+### ⚙️ Automations & Settings
+- The trigger and action of an existing automation can now be changed in `/automations`.
+- The server leaderboard can now also be limited to server members in `/settings > Advanced`.
+- `/team` now shows the permissions for single dashboard pages.
 
 ### 🔊 TempVoice & Welcome Messages
 - The TempVoice panel can now be sent to announcement channels, voice channels and public threads.
 - Welcome messages can now be sent to announcement channels.
+- Existing welcome texts can now be edited in `/welcome`.
 
-### 📅 Year in Review
+### 📅 [Year in Review](user_features.md#year-in-review)
 - Completely new design with two styles to choose from.
 - New charts for your months, active days and top commands.
 - The images now have a higher resolution.

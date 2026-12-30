@@ -11,6 +11,32 @@ Here you can find new features and improvements in each version of Cookie.
     [Support Server](https://cookieapp.me/support) for more details about bug reports and fixes.
 
 
+## 2026.12.1
+
+### 📝 Logging
+- **Mod logs** can now be configured in the **dashboard**, including log channels, events, extra options and excluded channels.
+
+### 🖼️ [Server Banner](features/banner.md)
+- Redesigned **banner backgrounds** and a new `Cookie Planet` background.
+- Banners in text channels now have a higher resolution.
+
+### 🤗 [Image Editing](images.md#image-editing)
+- New animated effects `dab` and `pat`.
+- The `wall` effect now fills the whole image.
+
+### 🎫 Ticket System
+- New tickets now take over **message permissions** from their Discord category, such as attaching files or adding reactions.
+- The ticket limit can be removed, and open and closed tickets can now use the same Discord category.
+
+### 🔊 TempVoice & Welcome Messages
+- The TempVoice panel can now be sent to announcement channels, voice channels and public threads.
+- Welcome messages can now be sent to announcement channels.
+
+### 🖌️ Miscellaneous
+- New design for `/daily`, `/steal` and `/cookie_party`.
+- Year in review images now have a higher resolution.
+
+
 ## 2026.12.0
 
 ### 🎨 New Feature: [Image Editing](images.md#image-editing)

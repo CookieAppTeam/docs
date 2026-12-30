@@ -3,6 +3,7 @@ Cookie provides detailed statistics and leaderboards for **text** and **voice** 
 
 - Use `/stats` to view activity stats for the **server** or **individual members**.
 - View the **server leaderboard** with `/leaderboard server`.
+- Use `/settings > Advanced` to make the leaderboard on the website visible to server members only.
 
 ![Stats Overview](https://cdn.cookieapp.me/docs/stats/stats.png){ width="400" }
 /// caption

@@ -17,6 +17,7 @@ It's simple!
 
 !!! info "Premium Status"
     To view your current premium status, use the command `/premium info`.
+    The [Dashboard](https://cookieapp.me) shows the premium status and limits of your server.
 
 ## Subscribe to Cookie Premium
 Simply open [Cookie's profile](https://discord.com/application-directory/1005119817294041209/store) within Discord. 

@@ -22,3 +22,10 @@ You can assign specific **roles** as ticket moderators who will have access to t
 You can **blacklist** users from creating tickets, either temporarily or permanently.
 
 - Use `/ticket blacklist` to manage the ticket blacklist.
+
+## Ticket Reviews
+Users can **rate the support** with 1–5 stars and leave optional feedback. As soon as a ticket is closed, the user who opened it receives a direct message with a review button.
+
+- Use `/ticket settings` and click `Reviews` to choose a review channel. Submitted reviews are sent to this channel.
+- To disable reviews for a single category, edit it with `/ticket categories` and select `Name, Description & More`.
+- Use `/mod user` to see the average rating of a moderator.

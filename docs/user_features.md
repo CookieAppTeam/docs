@@ -13,6 +13,16 @@ Set personal reminders using the `/reminder create` command.
 
 ---
 
+## 📅 Year in Review
+Use `/year-in-review` to look back at your messages, voice minutes and cookies of the year.
+
+- Click on `Change Style` to switch between two designs.
+
+!!! info
+    The current year is available from **December 15**. Until then, you will see the previous year.
+
+---
+
 ## Other Systems
 The following systems can be used in private chats as well:
 

@@ -22,3 +22,6 @@ Manage giveaway settings with an intuitive interface.
 
 ## View & Manage Giveaways
 Use `/giveaway manage` to view participants, redraw winners, or end active giveaways.
+
+## Giveaway Settings
+When a giveaway ends, its creator and sponsor receive a direct message. You can disable these messages by using `/settings` and selecting `Giveaway Settings`. Winners are still pinged in the channel.

@@ -33,7 +33,7 @@ Here you can find new features and improvements in each version of Cookie.
 - Welcome messages can now be sent to announcement channels.
 
 ### 📅 Year in Review
-- Choose between two styles, `Bakery` and `Panel`, with a button on every page.
+- New design.
 - New charts for your months, active days and top commands.
 - The images now have a higher resolution.
 

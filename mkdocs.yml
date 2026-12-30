@@ -66,6 +66,7 @@ nav:
   - 🖼️ Images: images.md
   - 🚬 Moderation:
     - mod/index.md
+    - Logging: mod/logging.md
     - User Reports: mod/reports.md
     - Team: mod/team.md
     - Verification: mod/verification.md

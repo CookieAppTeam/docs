@@ -21,14 +21,14 @@ Create a ticket panel where users can create support tickets.
 ## 🔊 [TempVoice](tempvoice.md)
 Allow users to create their own customizable voice channels!
 
-- Use `/tempvoice setup` to get started.
+- Use `/tempvoice` to get started.
 
 ---
 
 ## 🎉 [Giveaways](giveaway.md)
 Host powerful giveaways on your server.
 
-- Use `/giveaway create` to start a new giveaway.
+- Use `/giveaway start` to start a new giveaway.
 
 ---
 

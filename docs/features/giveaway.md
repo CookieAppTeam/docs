@@ -2,6 +2,7 @@
 Create giveaways in your server to reward your community members!
 
 - Use `/giveaway start` to start a new giveaway.
+- You can also start giveaways in the [Dashboard](https://cookieapp.me).
 
 You can choose different **requirements** to limit who can enter the giveaway (1).
 { .annotate }
@@ -9,7 +10,7 @@ You can choose different **requirements** to limit who can enter the giveaway (1
 1.  **The following requirements are available:**
     - Require a specific role
     - Exclude a role
-    - Limit to users without Nitro
+    - Limit to users who don't boost the server
     - Require message activity in the past X days
     - Require voice activity in the past X days
     - Require account age

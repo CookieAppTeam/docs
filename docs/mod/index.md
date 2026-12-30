@@ -3,7 +3,7 @@
 ## Setup
 Use `/mod settings` to configure moderation settings for your server.
 
-- Set up a **log channel** to keep track of moderation actions.
+- Set up a **log channel** to keep track of moderation actions. Learn more about [logging](logging.md).
 - Configure **automated moderation** to automatically take action against spam.
 
 ## Moderate Users

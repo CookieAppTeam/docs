@@ -13,6 +13,9 @@ You can create multiple **ticket categories** to organize your tickets.
 
 - Use `/ticket categories` to create and edit ticket categories.
 
+New tickets take over **message permissions** from their Discord category, such as attaching files or
+adding reactions.
+
 ## Ticket Moderators
 You can assign specific **roles** as ticket moderators who will have access to tickets.
 
@@ -22,6 +25,11 @@ You can assign specific **roles** as ticket moderators who will have access to t
 You can **blacklist** users from creating tickets, either temporarily or permanently.
 
 - Use `/ticket blacklist` to manage the ticket blacklist.
+
+## Ticket History
+You can view all tickets and their **transcripts** in the [Dashboard](https://cookieapp.me).
+
+- Use `/ticket settings` to open the ticket history of your server.
 
 ## Ticket Reviews
 Users can **rate the support** with 1–5 stars and leave optional feedback. As soon as a ticket is closed, the user who opened it receives a direct message with a review button.

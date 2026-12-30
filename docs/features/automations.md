@@ -16,13 +16,14 @@ Triggers are events that activate an automation. Some examples include:
 - User joins the server
 - Message is sent
 - User receives/loses a role
-- Reaction added/removed
+- Reaction added
 
 ## Actions
 Actions are tasks that are executed when an automation is triggered. Some examples include:
 
 - Give roles
 - Remove roles
+- Send message
 - Publish message
 - Add reaction
 - Create thread

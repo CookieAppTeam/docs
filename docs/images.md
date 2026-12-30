@@ -12,7 +12,7 @@ Add funny effects to images, GIFs and avatars.
 
 Choose an effect in the menu, which only you can see, and click `Post` to send the result.
 
-![Image Editing Menu](https://cdn.cookieapp.me/docs/images/image_editing.png){ width="450" }
+![Image Editing Menu](https://cdn.cookieapp.me/docs/images/image_editing.png){ width="320" }
 /// caption
 Choose an effect, add a text or change the eyes.
 ///
